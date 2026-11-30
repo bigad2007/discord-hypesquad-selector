@@ -49,7 +49,7 @@ flowchart TD
     I -->|"아니오"| J["오류 표시 · F5 안내"]
     I -->|"예"| K["토큰 헤더가 채워진 상태로 모달 활성화"]
     K --> L["하우스 버튼 클릭"]
-    L --> M["POST discord.com/api/v9/hypesquad/online<br/>house_id: 1 / 2 / 3"]
+    L --> M["POST /api/v9/hypesquad/online<br/>house_id 1 / 2 / 3"]
     M --> N{"응답"}
     N -->|"204 또는 ok"| O["성공 색상 · 2.2초 뒤 모달 닫기"]
     N -->|"4xx · 5xx"| P["서버 오류 코드 표시"]
